@@ -1,0 +1,170 @@
+.footer {
+	margin-block-start: 13.4375rem;
+	padding-block-end: 2.9375rem;
+	color: var(--white);
+	background-color: var(--grayscale-01);
+	
+	.footer-links {
+		line-height: 140%;
+		font-weight: 500;
+		color: var(--white);
+
+		&:hover,
+		&:focus,
+		&:hover .footer-title,
+		&:focus .footer-title,
+		&:hover svg rect,
+		&:focus svg rect {
+			color: var(--primary-01);
+			stroke: var(--primary-01);
+		}
+
+		&:hover svg path,
+		&:focus svg path {
+			stroke: var(--primary-01);
+			fill: var(--primary-01);
+		}
+
+		.kids {
+			max-inline-size: 3.3125rem;
+			flex-shrink: 0;
+
+			@include media-mx(991) {
+				max-inline-size: 2.1875rem;
+			}
+		}
+
+		svg rect {
+			stroke: var(--white);
+		}
+
+		svg path {
+			stroke: var(--white);
+			fill: var(--white);
+		}
+
+		@include media-mx(991) {
+			font-size: 0.875rem;
+		}
+	}
+
+	.footer-title {
+		margin-block-end: 1.25rem;
+		font-size: 1.25rem;
+		font-weight: 700;
+		color: var(--white);
+
+		@include media-mn(1900) {
+			margin-block-end: 1.5rem;
+			font-size: 1.5rem;
+		}
+
+		@include media-mx(991) {
+			font-size: 1.125rem;
+		}
+	}
+
+	/*
+	* Верхняя часть
+	*/
+
+	.footer-head {
+		margin-block-start: 6.25rem;
+		border-block-end: 1px solid #34394d;
+		padding-block-end: 2.5rem;
+
+		.logo {
+			display: block;
+			max-inline-size: 17.875rem;
+
+			@include media-mx(991) {
+				max-inline-size: 8rem;
+			}
+
+			@include media-mx(767) {
+				margin-block-end: 2rem;
+			}
+		}
+
+		.tel,
+		.email {
+			display: block;
+			inline-size: fit-content;
+			font-weight: 700;
+			font-size: 1.25rem;
+
+			@include media-mn(1900) {
+				font-size: 1.5rem;
+			}
+
+			@include media-mx(991) {
+				font-size: 1.125rem;
+			}
+		}
+
+		.tel {
+			@include media-mx(767) {
+				margin-block-end: 1rem;
+			}
+		}
+
+		.email {
+			@include media-mx(767) {
+				margin-block-end: 1.5rem;
+			}
+		}
+
+		@include media-mx(767) {
+			margin-block-start: 2.5rem;
+			padding-block-end: 1.5rem;
+		}
+	}
+
+	/*
+	* Средняя часть
+	*/
+
+	.footer-middle {
+		margin-block-start: 2.5rem;
+
+		.polite {
+			margin-block-end: 3.375rem;
+		}
+	}
+
+	/*
+	* Нижняя часть
+	*/
+
+	.footer-bottom {
+		margin-block-start: 4.375rem;
+
+		.footer-title {
+			@include media-mx(767) {
+				margin-block-end: 0.5rem;
+			}
+		}
+
+		@include media-mx(767) {
+			margin-block-start: 2.5rem;
+		}
+	}
+
+	/*
+	* Cookie
+	*/
+
+	.cookie {
+		display: block;
+		margin-block-start: 2rem;
+		border-block-start: 1px solid #34394d;
+		padding-block-start: 1.5rem;
+		font-size: 0.75rem;
+		font-weight: 500;
+	}
+
+	@include media-mx(991) {
+		margin-block-start: 6.25rem;
+		padding-block-end: 1.5rem;
+	}
+}

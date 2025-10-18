@@ -1,0 +1,232 @@
+.programs {
+	margin-top: 192px;
+	@include media-mx(992) {
+		margin-top: 80px;
+	}
+
+	h2 {
+		line-height: 140%;
+		max-width: 985px;
+		margin: 0 auto 100px;
+		letter-spacing: 1.25px;
+
+		span {
+			color: var(--grayscale-01);
+			background: var(--primary-03);
+			@include media-mx(992) {
+				color: var(--primary-03);
+				background: initial;
+			}
+		}
+
+		@include media-mx(992) {
+			line-height: 28.8px;
+			margin-bottom: 40px;
+		}
+	}
+
+	.programs-slider {
+		padding: 30px 0;
+		cursor: pointer;
+		@include media-mn(1900) {
+			max-width: 2100px !important;
+		}
+
+		.swiper-wrapper {
+			align-items: center;
+		}
+
+		.swiper-slide {
+			transform: scale(0.9);
+		}
+
+		.swiper-slide-active {
+			transform: scale(1);
+		}
+
+		.slide-box {
+			transition: all 0.5s ease-in-out;
+			border-radius: 32px;
+			background-color: var(--grayscale-01);
+
+			.img-box {
+				position: relative;
+
+				span {
+					font-size: 12px;
+					font-weight: 500;
+					line-height: 1;
+					position: absolute;
+					z-index: 2;
+					top: 24px;
+					left: 32px;
+					width: fit-content;
+					padding: 3px 10px;
+					color: var(--white);
+					border-radius: 32px;
+					background: var(--grayscale-02);
+
+					img {
+						width: 18px;
+						height: 18px;
+					}
+				}
+
+				img {
+					width: 100%;
+					height: auto;
+
+					border-radius: 32px 32px 0 0;
+				}
+			}
+
+			.text-box {
+				position: relative;
+				margin: 32px;
+				border-radius: 0 0 32px 32px;
+				background-color: var(--grayscale-01);
+
+				h3 {
+					font-size: 24px;
+					font-weight: 700;
+					line-height: 120%;
+					position: relative;
+					z-index: 2;
+					text-align-last: left;
+					color: var(--white);
+					@include media-mn(1900) {
+						font-size: 21px;
+					}
+					@include media-mx(991) {
+						display: inline-block;
+						margin-bottom: 20px;
+					}
+				}
+
+				span {
+					font-size: 14px;
+					font-weight: 400;
+					line-height: 140%;
+					position: absolute;
+					z-index: 2;
+					bottom: -30px;
+					left: 0;
+					display: block;
+					opacity: 0;
+					color: var(--grayscale-04);
+					@include media-mx(991) {
+						position: relative;
+						bottom: 0;
+						margin-bottom: 10px;
+						opacity: 1;
+					}
+				}
+
+				button {
+					font-size: 16px;
+					font-weight: 400;
+					line-height: 140%;
+					position: absolute;
+					z-index: 2;
+					bottom: -100px;
+					left: 0;
+					display: block;
+					width: fit-content;
+					padding: 12px 24px;
+					cursor: pointer;
+					text-align: center;
+					opacity: 0;
+					color: var(--white);
+					border: 1px solid var(--white);
+					border-radius: 32px;
+					background-color: initial;
+
+					@include media-mx(991) {
+						position: relative;
+						bottom: 0;
+						opacity: 1;
+					}
+				}
+			}
+
+			&::before {
+				position: absolute;
+				z-index: 1;
+				top: 0;
+				right: 0;
+				bottom: 0;
+				left: 0;
+				content: '';
+				transition: opacity 0.3s ease-in-out;
+				pointer-events: none;
+				opacity: 0;
+				border-radius: 32px;
+				background: linear-gradient(180deg, rgba(0, 0, 0, 0.2) 0%, #000 100%);
+			}
+
+			h3,
+			.text-box span,
+			button {
+				transition: transform 0.5s ease-in-out;
+			}
+
+			&:hover {
+				transform: scale(1.03);
+
+				h3,
+				.text-box span,
+				button {
+					transform: translateY(-100px);
+					opacity: 1;
+
+					@include media-mx(991) {
+						transform: translateY(0);
+					}
+				}
+
+				&::before {
+					opacity: 1;
+				}
+			}
+		}
+	}
+
+	.programs-navigation {
+		position: relative;
+		width: 104px;
+		height: 48px;
+		margin-top: 10px;
+		border-radius: 40px;
+		background: var(--grayscale-07);
+
+		.programs-next,
+		.programs-prev {
+			top: 4px;
+			width: 40px;
+			height: 40px;
+			margin-top: 0;
+			transition: all 0.3s ease-in-out;
+			color: var(--grayscale-05);
+			border-radius: 50%;
+			background-color: var(--white);
+
+			&:hover {
+				color: var(--white);
+				background-color: var(--grayscale-01);
+			}
+		}
+
+		.programs-next::after,
+		.programs-prev::after {
+			font-size: 20px;
+		}
+
+		.programs-next {
+			right: 4px;
+		}
+
+		.programs-prev {
+			left: 4px;
+		}
+	}
+}

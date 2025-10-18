@@ -1,0 +1,139 @@
+.catalog {
+	.modal-dialog {
+		display: flex;
+		width: 100%;
+		max-width: 80vw;
+		max-height: none;
+		height: auto;
+
+		.modal-content {
+			width: 100%;
+			max-width: 100%;
+			padding: 2rem;
+			border-radius: 32px;
+			background: var(--white);
+			box-shadow: 0 0 1px 0 rgba(19, 23, 35, 0.04), 0 2px 6px 0 rgba(19, 23, 35, 0.04), 0 10px 20px 0 rgba(19, 23, 35, 0.04);
+
+			.modal-catalog {
+				.form-search {
+					form {
+						width: 90%;
+						margin-bottom: 24px;
+					}
+				}
+			}
+
+			.curses {
+				display: flex;
+				flex-direction: column;
+				row-gap: 20px;
+
+				li {
+					border-radius: 12px;
+
+					&:hover {
+						background-color: var(--grayscale-07);
+					}
+
+					a {
+						display: flex;
+						align-items: center;
+						padding: 16px 24px;
+						color: var(--grayscale-01);
+						column-gap: 12px;
+
+						@include media-mx(1200) {
+							padding: 12px 18px;
+						}
+
+						img {
+							width: 24px;
+							height: 24px;
+						}
+					}
+				}
+			}
+
+			.catalog-slider {
+				b {
+					display: inline-block;
+					font-size: clamp(1.75rem, 1.659rem + 0.455vw, 2rem);
+					font-weight: 700;
+					line-height: 120%;
+					margin-bottom: 33px;
+				}
+
+				.lesson {
+					scrollbar-width: none;
+
+					&::-webkit-scrollbar {
+						display: none;
+					}
+
+					ul {
+						display: flex;
+						flex-direction: column;
+						row-gap: 52px;
+
+						li {
+							border-radius: 12px;
+
+							a {
+								font-size: 20px;
+								font-weight: 700;
+								line-height: 120%;
+								display: flex;
+								align-items: center;
+								color: var(--grayscale-01);
+								column-gap: 24px;
+							}
+						}
+					}
+				}
+
+				.catalog-navigation {
+					position: absolute;
+					z-index: 2;
+					top: 0;
+					right: 0;
+					display: flex;
+					width: fit-content;
+					padding: 4px 0;
+					border-radius: 40px;
+					background: var(--grayscale-07);
+					column-gap: 16px;
+
+					.catalog-next,
+					.catalog-prev {
+						position: relative;
+						width: 40px;
+						height: 40px;
+						margin-top: 0;
+						transition: all 0.3s ease-in-out;
+						color: var(--grayscale-05);
+						border-radius: 50%;
+						background-color: var(--white);
+
+						&:hover {
+							color: var(--white);
+							background-color: var(--grayscale-01);
+						}
+					}
+
+					.catalog-next::after,
+					.catalog-prev::after {
+						font-size: 20px;
+					}
+
+					.catalog-next {
+						right: 4px;
+					}
+
+					.catalog-prev {
+						left: 4px;
+					}
+				}
+			}
+		}
+	}
+}

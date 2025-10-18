@@ -1,0 +1,94 @@
+<div aria-hidden="true" aria-labelledby="feedbackModalLabel" class="modal fade" id="feedbackModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="feedback-form-2">
+                <div class="row">
+                    <div class="col-12">
+                        <h2>Заполните форму, чтобы получить урок</h2>
+                    </div>
+                </div>
+                <form
+					action="https://geniumlab.online/pl/lite/block-public/process-html?id=2138531815"
+                    class="lt-normal-form lt-form-inner lt-form"
+					id="ltForm3532464"
+                    method="post"
+                >
+                    <div class="row">
+                        <input
+                            class="form-control"
+                            id="name"
+                            name="formParams[full_name]"
+                            placeholder="Имя"
+                            required
+                            type="text"
+                            value=""
+                        />
+                        <input class="form-control"
+                               id="phone"
+                               name="formParams[phone]"
+                               placeholder="Телефон"
+                               required
+                               type="tel" />
+                        <input class="form-control"
+                               id="email"
+                               name="formParams[email]"
+                               placeholder="E-mail"
+                               required
+                               type="email" />
+                        <input name="formParams[setted_offer_id]" type="hidden" />
+                        <div class="checkbox-group d-flex align-items-center">
+                            <input id="accept-terms" name="accept-terms" required type="checkbox" />
+                            <label for="accept-terms">
+								<span
+                                >Принимаю условия <a href="https://geniumlab.getcourse.ru/oferta">оферты</a> и согласен на
+									<a href="https://geniumlab.getcourse.ru/privacy">обработку персональных данных</a></span
+                                >
+                            </label>
+                        </div>
+                        <button
+                            class="btn"
+							id="button9882310"
+							onclick="if(window['btnprs67b46b5ccc962']){return false;}window['btnprs67b46b5ccc962']=true;setTimeout(function(){window['btnprs67b46b5ccc962']=false},6000);return true;"
+                            type="submit"
+                        >
+                            <p>Оставить заявку</p>
+                        </button>
+                        <input
+                            class="__gc__internal__form__helper"
+                            id="136116067b46b5cbf286"
+                            name="__gc__internal__form__helper"
+                            type="hidden"
+                            value=""
+                        />
+                        <input
+                            class="__gc__internal__form__helper_ref"
+                            id="136116067b46b5cbf286ref"
+                            name="__gc__internal__form__helper_ref"
+                            type="hidden"
+                            value=""
+                        />
+                        <input name="requestTime" type="hidden" value="1736105537" />
+                        <input name="requestSimpleSign" type="hidden" value="06b10ad2967bef6563e1dfc493b746e2" />
+                        <input name="isHtmlWidget" type="hidden" value="1" />
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+<script>
+    window.addEventListener("load", function() {
+        let loc = document.getElementById("136116067b46b5cbf286");
+        loc.value = window.location.href;
+        let ref = document.getElementById("136116067b46b5cbf286ref");
+        ref.value = document.referrer;
+
+        let statUrl =
+            "https://geniumlab.online/stat/counter?ref=" +
+            encodeURIComponent(document.referrer) +
+            "&loc=" +
+            encodeURIComponent(document.location.href);
+        document.getElementById("gccounterImgContainer").innerHTML =
+            "<img width=1 height=1 style='display:none' id='gccounterImg' src='" + statUrl + "'/>";
+    });
+</script>

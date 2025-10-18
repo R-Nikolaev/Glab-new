@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ru">
+@@include('html/head.html', { 'title': 'Главная' })
+
+<body>
+<div class="wrapper">
+	@@include('html/banner.html')
+	@@include('html/header.html')
+	<main class="page">
+		<div data-observ></div>
+		@@include('html/hero.html')
+		@@include('html/about.html')
+		@@include('html/programs.html')
+		@@include('html/profession.html')
+		@@include('html/where_to_go.html')
+		@@include('html/awesome.html')
+		@@include('html/reviews.html')
+		@@include('html/result.html')
+		<!-- START: Genimus — Преимущества + SEO-текст (чистый вариант) -->
+		<section id="genimus-adv-seo">
+			<style>
+				#genimus-adv-seo {
+					--bg-light: #f9f9f9;
+					--bg-white: #ffffff;
+					--text-1: #222;
+					--text-2: #444;
+					--muted: #555;
+					--shadow: 0 4px 20px rgba(0,0,0,0.06);
+					--shadow-hover: 0 10px 28px rgba(0,0,0,0.10);
+					display: block;
+					width: 100%;
+				}
+				#genimus-adv-seo .gen-section { padding: 72px 16px; }
+				#genimus-adv-seo .gen-container { max-width: 1180px; margin: 0 auto; }
+				#genimus-adv-seo .gen-title {
+					text-align: center;
+					margin: 0 0 40px;
+					font-weight: 700;
+					font-size: 32px;
+					line-height: 1.25;
+					color: var(--text-1);
+				}
+
+				/* Преимущества */
+				#genimus-adv-seo .gen-advantages { background: var(--bg-light); }
+				#genimus-adv-seo .gen-adv-grid {
+					display: grid;
+					grid-template-columns: repeat(3, 1fr);
+					gap: 20px;
+				}
+				#genimus-adv-seo .gen-card {
+					background: var(--bg-white);
+					border-radius: 16px;
+					padding: 28px 24px;
+					box-shadow: var(--shadow);
+					transition: transform .25s ease, box-shadow .25s ease;
+				}
+				#genimus-adv-seo .gen-card:hover {
+					transform: translateY(-4px);
+					box-shadow: var(--shadow-hover);
+				}
+				#genimus-adv-seo .gen-icon {
+					width: 60px;
+					height: 60px;
+					border-radius: 50%;
+					background: #eee;
+					display: grid;
+					place-items: center;
+					margin-bottom: 14px;
+					color: #666;
+				}
+				#genimus-adv-seo .gen-icon svg { width: 28px; height: 28px; stroke: currentColor; }
+				#genimus-adv-seo .gen-card h3 {
+					margin: 8px 0 8px;
+					font-size: 20px;
+					font-weight: 600;
+					color: var(--text-1);
+				}
+				#genimus-adv-seo .gen-card p {
+					margin: 0;
+					font-size: 15px;
+					line-height: 1.55;
+					color: var(--muted);
+				}
+
+				/* SEO-текст */
+				#genimus-adv-seo .gen-seo { background: var(--bg-white); }
+				#genimus-adv-seo .gen-seo-wrap { max-width: 900px; margin: 0 auto; }
+				#genimus-adv-seo .gen-seo p {
+					font-size: 16px;
+					line-height: 1.7;
+					color: var(--text-2);
+					margin: 0 0 18px;
+				}
+				#genimus-adv-seo .gen-seo a {
+					color: inherit;
+					text-decoration: underline;
+				}
+
+				/* Адаптив */
+				@media (max-width: 1024px) {
+					#genimus-adv-seo .gen-adv-grid { grid-template-columns: repeat(2, 1fr); }
+					#genimus-adv-seo .gen-title { font-size: 28px; }
+				}
+				@media (max-width: 600px) {
+					#genimus-adv-seo .gen-section { padding: 52px 14px; }
+					#genimus-adv-seo .gen-adv-grid { grid-template-columns: 1fr; gap: 16px; }
+					#genimus-adv-seo .gen-card { padding: 22px 18px; }
+					#genimus-adv-seo .gen-card h3 { font-size: 18px; }
+					#genimus-adv-seo .gen-seo p { font-size: 15px; }
+					#genimus-adv-seo .gen-title { font-size: 22px; }
+				}
+			</style>
+
+			<!-- Преимущества -->
+			<div class="gen-section gen-advantages">
+				<div class="gen-container">
+					<h2 class="gen-title">Почему выбирают онлайн-школу Genimus?</h2>
+					<div class="gen-adv-grid">
+						<article class="gen-card">
+							<div class="gen-icon">
+								<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+									<polygon points="12 2 15 8.5 22 9 17 13.5 18.5 20 12 16.5 5.5 20 7 13.5 2 9 9 8.5 12 2"></polygon>
+								</svg>
+							</div>
+							<h3>Практика с первого дня</h3>
+							<p>Реальные кейсы и проекты для портфолио.</p>
+						</article>
+						<article class="gen-card">
+							<div class="gen-icon">
+								<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+									<polygon points="3 7 12 3 21 7 12 11 3 7"></polygon>
+									<polyline points="3 12 12 16 21 12"></polyline>
+									<polyline points="3 17 12 21 21 17"></polyline>
+								</svg>
+							</div>
+							<h3>Современные направления</h3>
+							<p>Python, Java, JavaScript, веб-разработка, дизайн, AI.</p>
+						</article>
+						<article class="gen-card">
+							<div class="gen-icon">
+								<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+									<circle cx="12" cy="12" r="9"></circle>
+									<polyline points="12 6 12 12 16 14"></polyline>
+								</svg>
+							</div>
+							<h3>Гибкий онлайн-формат</h3>
+							<p>Учитесь в удобное время из любой точки.</p>
+						</article>
+						<article class="gen-card">
+							<div class="gen-icon">
+								<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+									<path d="M16 21v-2a4 4 0 0 0-8 0v2"></path>
+									<circle cx="12" cy="7" r="4"></circle>
+									<path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+									<path d="M2 21v-2a4 4 0 0 1 3-3.87"></path>
+								</svg>
+							</div>
+							<h3>Преподаватели-практики</h3>
+							<p>Эксперты из IT-компаний делятся опытом.</p>
+						</article>
+						<article class="gen-card">
+							<div class="gen-icon">
+								<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+									<rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+									<path d="M16 7V5a4 4 0 0 0-8 0v2"></path>
+								</svg>
+							</div>
+							<h3>Быстрый старт карьеры</h3>
+							<p>Помощь с резюме и подготовкой к собеседованиям.</p>
+						</article>
+						<article class="gen-card">
+							<div class="gen-icon">
+								<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+									<path d="M21 15a4 4 0 0 1-4 4H8l-5 3 1.5-4.5A4 4 0 0 1 4 15V7a4 4 0 0 1 4-4h9a4 4 0 0 1 4 4z"></path>
+								</svg>
+							</div>
+							<h3>Поддержка сообщества</h3>
+							<p>Наставники и комьюнити на каждом шаге.</p>
+						</article>
+					</div>
+				</div>
+			</div>
+
+			<!-- SEO-текст -->
+			<div class="gen-section gen-seo">
+				<div class="gen-container gen-seo-wrap">
+					<h2 class="gen-title">Онлайн-курсы программирования и IT-профессий от Genimus</h2>
+					<p>
+						Genimus — современная онлайн-школа, где можно освоить востребованные направления:
+						программирование, дизайн, искусственный интеллект, мобильная и веб-разработка.
+						Мы даём онлайн-обучение с практикой на реальных проектах и помогаем собрать портфолио.
+					</p>
+					<p>
+						Выберите путь:
+						<a href="https://genimus.ru/courses/" target="_self">курсы Python онлайн</a>,
+						<a href="https://genimus.ru/java_junior/" target="_self">курсы Java онлайн</a>,
+						<a href="https://genimus.ru/web/" target="_self">веб-разработка</a>,
+						UX/UI-дизайн, SQL и другие направления. Программы подходят новичкам и тем, кто прокачивает навыки —
+						от обучения с нуля до профессионального уровня.
+					</p>
+					<p>
+						Формат обучения — удобно и гибко: видеоуроки, задания, обратная связь от преподавателей
+						и поддержка комьюнити. Тысячи студентов уже выбрали IT-курсы онлайн Genimus,
+						чтобы начать карьеру в IT или сменить профессию.
+					</p>
+					<p>
+						Начните бесплатно — получите доступ к первым урокам и убедитесь в эффективности программы.
+					</p>
+				</div>
+			</div>
+		</section>
+		<!-- END: Genimus — Преимущества + SEO-текст -->
+	</main>
+	@@include('html/footer.html')
+	@@include('html/fixed-button.html')
+<!--	@@include('html/modal.html')-->
+	@@include('html/catalog-modal.html')
+	@@include('html/modal-cookie.html')
+
+	@@include('html/feedback-java.html')
+	@@include('html/feedback-enterIT.html')
+	@@include('html/feedback-python.html')
+	@@include('html/feedback-js.html')
+	@@include('html/feedback-sql.html')
+	@@include('html/feedback-web.html')
+	@@include('html/feedback-ai.html')
+	@@include('html/feedback-3d-dis.html')
+	@@include('html/feedback-3d-mod.html')
+	@@include('html/feedback-tilda.html')
+	@@include('html/feedback-consultation.html')
+	@@include('html/feedback-market.html')
+</div>
+@@include('html/script.html')
+</body>
+</html>

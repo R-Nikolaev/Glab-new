@@ -1,0 +1,268 @@
+.modal-content {
+	padding: 2rem;
+	border-radius: 2rem;
+	background: url("./../images/bg-form-2.jpg");
+	background-repeat: no-repeat !important;
+	background-position: center !important;
+	background-size: cover !important;
+	max-inline-size: 45.75rem;
+
+	.feedback-form-2 {
+		margin-block-start: 1.5rem;
+
+		h2 {
+			font-size: 2.5rem;
+			font-weight: 700;
+			color: var(--grayscale-01);
+			margin-block-end: 1rem;
+
+			@include media-mx(991) {
+				font-size: 2rem;
+			}
+		}
+
+		p {
+			font-size: 1.125rem;
+			font-weight: 500;
+			line-height: 120%;
+			display: block;
+			color: var(--grayscale-02);
+			margin-block-end: 2rem;
+
+			@include media-mx(991) {
+				font-size: 1rem;
+			}
+		}
+
+		form {
+			.checkbox-group {
+				display: flex;
+				align-items: center;
+				margin-block-end: 2.5rem;
+
+				input[type="checkbox"] {
+					position: absolute;
+					z-index: 1;
+					cursor: pointer;
+					opacity: 0;
+					block-size: 1.875rem;
+					inline-size: 100%;
+				}
+
+				input[type="checkbox"]:checked + label::before {
+					position: relative;
+					border-color: var(--grayscale-01);
+					background-color: var(--grayscale-01);
+					background-image: url("data:image/svg+xml,%3Csvg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M2 5C2 3.34315 3.34315 2 5 2H19C20.6569 2 22 3.34315 22 5V19C22 20.6569 20.6569 22 19 22H5C3.34315 22 2 20.6569 2 19V5Z' fill='%231F222E'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M18.0304 9.03033L11.0304 16.0303C10.7375 16.3232 10.2626 16.3232 9.96973 16.0303L5.96973 12.0303L7.03039 10.9697L10.5001 14.4393L16.9697 7.96967L18.0304 9.03033Z' fill='white'/%3E%3C/svg%3E%0A");
+					background-size: cover;
+				}
+
+				label {
+					display: flex;
+					align-items: center;
+					cursor: pointer;
+
+					&::before {
+						display: inline-block;
+						flex-grow: 0;
+						flex-shrink: 0;
+						content: "";
+						cursor: pointer;
+						border: 1px solid #adb5bd;
+						border-radius: 0.25em;
+						background-repeat: no-repeat;
+						background-position: center center;
+						background-size: 50% 50%;
+						margin-inline-end: 0.5em;
+						block-size: 1.5rem;
+						inline-size: 1.5rem;
+
+						@include media-mx(991) {
+							inline-size: 1rem;
+							block-size: 1rem;
+						}
+					}
+				}
+
+				label span {
+					font-family: var(--font-family);
+					font-size: 0.875rem;
+					font-weight: 500;
+					color: var(--grayscale-01);
+
+					a {
+						position: relative;
+						z-index: 2;
+						text-decoration: underline;
+						color: inherit;
+					}
+
+					@include media-mx(991) {
+						font-size: 0.75rem;
+						line-height: 110%;
+						letter-spacing: 0;
+					}
+				}
+
+				@include media-mx(991) {
+					margin-block-end: 1.625rem;
+				}
+			}
+
+			.btn {
+				font-size: 1.125rem;
+				font-weight: 500;
+				position: relative;
+				z-index: 2;
+				display: block;
+				overflow: hidden;
+				padding: 1.5rem 4.25rem 1.5rem 2.25rem;
+				transition: all 0.5s ease-in-out;
+				text-align: center;
+				text-decoration: none;
+				color: var(--white);
+				border-radius: 2.5rem;
+				background-color: var(--grayscale-01);
+				inline-size: fit-content;
+
+				&:hover {
+					color: var(--white);
+					background-color: var(--primary-01);
+
+					p::before {
+						transform: translateY(-50%) scale(99);
+					}
+
+					p::after {
+						opacity: 1;
+					}
+				}
+
+				p {
+					font-family: var(--font-family);
+					font-size: 1.25rem;
+					font-weight: 500;
+					line-height: 120%;
+					position: relative;
+					z-index: 2;
+					margin: 0 !important;
+					padding: 0 !important;
+					text-align: center;
+					color: var(--white);
+
+					&::before,
+					&::after {
+						position: absolute;
+						z-index: -1;
+						content: "";
+						transition: all 0.5s ease-in-out;
+						transform: translateY(-50%);
+						border-radius: 2.5rem;
+						border-radius: 50%;
+						background-color: var(--primary-01);
+						inset-block-start: 50%;
+						inset-inline-end: -1.875rem;
+						block-size: 0.625rem;
+						inline-size: 0.625rem;
+
+						@include media-mn(1900) {
+							inset-inline-end: -1.4375rem;
+							inline-size: 0.75rem;
+							block-size: 0.75rem;
+						}
+
+						@include media-mx(991) {
+							inset-inline-end: -1rem;
+							inline-size: 0.375rem;
+							block-size: 0.375rem;
+						}
+					}
+
+					&::after {
+						opacity: 0;
+						background-color: var(--white);
+					}
+
+					@include media-mx(991) {
+						font-size: 1rem;
+					}
+				}
+
+				@include media-mn(1900) {
+					font-size: 1.25rem;
+					padding: 1.75rem 4.5rem 1.75rem 2.5rem;
+				}
+
+				@include media-mx(991) {
+					padding: 1rem 2.125rem 1rem 1.5rem;
+				}
+			}
+
+			input {
+				padding: 1.25rem;
+				border: 1px solid var(--grayscale-06);
+				border-radius: 0.75rem;
+				background: rgb(255 255 255 / 60%);
+				inline-size: 100%;
+				backdrop-filter: blur(0.25rem);
+
+				&::placeholder {
+					font-family: var(--font-family);
+					font-size: 1.125rem;
+					font-weight: 500;
+					position: absolute;
+					transition: all 0.3s ease;
+					transform: translateY(-50%);
+					color: var(--grayscale-06);
+					inset-block-start: 50%;
+					inset-inline-start: 0.9375rem;
+
+					@include media-mx(993) {
+						font-size: 1rem;
+					}
+				}
+
+				&:nth-child(1) {
+					margin-block-end: 1rem;
+					inline-size: 100%;
+				}
+
+				&:nth-child(2) {
+					margin-inline-end: 1rem;
+				}
+
+				&:nth-child(2),
+				&:nth-child(3) {
+					margin-block-end: 1.5rem;
+					inline-size: calc(50% - 0.5rem);
+				}
+
+				&:focus::placeholder,
+				&:not(:placeholder-shown)::placeholder {
+					font-family: var(--font-family);
+					font-size: 0.625rem;
+					font-weight: 500;
+					transform: translateY(-190%);
+					color: var(--grayscale-06);
+				}
+
+				&:focus {
+					border: 1px solid var(--primary-01);
+					outline: none;
+				}
+
+				@include media-mx(991) {
+					padding: 1rem;
+				}
+			}
+		}
+
+		@include media-mx(991) {
+			margin-block-start: 1.125rem;
+		}
+	}
+
+	@include media-mx(991) {
+		padding: 1rem;
+	}
+}

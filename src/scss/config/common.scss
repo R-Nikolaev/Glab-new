@@ -1,0 +1,113 @@
+// Заголовки, общие БЄМ блоки и прочее...
+.btn {
+	border-radius: 40px;
+	background-color: var(--grayscale-01);
+	color: var(--white);
+	transition: all .5s ease-in-out;
+  }
+// Заголовки, общие БЄМ блоки и прочее...
+.section-title {
+	margin-block-end: 5rem;
+	text-align: center;
+	font-size: 3.25rem;
+	font-weight: 700;
+	color: var(--grayscale-01);
+
+	span {
+		display: inline-block;
+		margin: 0 auto;
+		border-radius: 1rem;
+		inline-size: fit-content;
+		padding: 0.5rem 1.5rem;
+		color: #fff;
+
+		@include media-mx(991) {
+			display: inline;
+			margin: 0;
+			padding: 0!important;
+			background-color: initial !important;
+		}
+	}
+
+	@include media-mx(1900) {
+		font-size: 3rem;
+	}
+
+	@include media-mx(991) {
+		margin-block-end: 2rem;
+		text-align: start;
+		font-size: 1.5rem;
+	}
+}
+
+[class*="__container"] {
+	&.grey {
+		position: relative;
+		padding-block: 5rem;
+
+		.bg {
+			position: absolute;
+			inset: 0;
+			z-index: -1;
+			margin: 0 auto;
+			inline-size: 100%;
+			block-size: 100%;
+			background-color: var(--grayscale-07);
+
+			@include media-mn(1740) {
+				border-radius: 2rem;
+				inline-size: calc(100% - (rem($main-offset) * 2));
+			}
+		}
+
+		@include media-mx(991) {
+			border-radius: 0;
+			padding-block: 1.5rem;
+		}
+	}
+}
+
+.form-search {
+	form {
+		position: relative;
+		z-index: 1;
+		width: 100%;
+		padding: 12px;
+		color: #bec3d3;
+		border-radius: 12px;
+		background-color: var(--grayscale-07);
+
+		&:before {
+			position: absolute;
+			z-index: 1;
+			top: 50%;
+			left: 12px;
+			width: 24px;
+			height: 24px;
+
+			content: '';
+			transform: translateY(-50%);
+			background-image: url('data:image/svg+xml,%3Csvg width=\'24\' height=\'24\' viewBox=\'0 0 24 24\' fill=\'none\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cpath d=\'M10 17C13.866 17 17 13.866 17 10C17 6.13401 13.866 3 10 3C6.13401 3 3 6.13401 3 10C3 13.866 6.13401 17 10 17Z\' stroke=\'%239EA4BE\' stroke-linecap=\'round\' stroke-linejoin=\'round\' /%3E%3Cpath d=\'M21 21L15 15\' stroke=\'%239EA4BE\' stroke-linecap=\'round\' stroke-linejoin=\'round\' /%3E%3C/svg%3E');
+			background-size: cover;
+		}
+
+		input {
+			font-weight: 500;
+			line-height: 140%;
+			padding-left: 28px;
+			color: var(--grayscale-05);
+			background-color: var(--grayscale-07);
+
+			&::placeholder {
+				color: var(--grayscale-06);
+			}
+		}
+	}
+}
+
+.disabled-link{
+	pointer-events: none;
+	cursor: default;
+	color: #999!important;
+	text-decoration: none;
+}

@@ -1,0 +1,86 @@
+.where-to-go {
+	margin-top: 180px;
+	color: var(--white);
+	@include media-mx(767) {
+		margin-top: 80px;
+		color: var(--grayscale-01);
+	}
+
+	.content-box {
+		padding: 24px 24px 24px 80px;
+		border-radius: 24px;
+		background-image: url('./../images/where_to_go.jpg');
+		background-repeat: no-repeat;
+		background-position: center;
+		background-size: cover;
+
+		@include media-mx(991) {
+			padding: 16px;
+			border-radius: 16px;
+		}
+
+		.section-title {
+			font-size: 32px;
+			font-weight: 700;
+			line-height: 125%;
+			margin-bottom: 16px;
+			text-align: left;
+
+			span {
+				padding: 2px 16px;
+				color: #1f222e;
+				border-radius: 16px;
+				background-color: #c8ff32;
+
+				@include media-mx(991) {
+					padding: 0;
+					color: #c8ff32;
+				}
+			}
+
+		}
+
+		.section-text {
+			font-size: 20px;
+			font-weight: 700;
+			max-width: 50%;
+			margin-bottom: 40px;
+			color: #fff;
+
+			@include media-mx(991) {
+				max-width: 100%;
+			}
+		}
+
+		.btn {
+			width: fit-content;
+			padding: 16px 24px;
+			background: #6c4fe1;
+
+			@include media-mx(991) {
+				width: 100%;
+			}
+		}
+
+		.img-box {
+			max-width: 588px;
+			margin-left: auto;
+			border-radius: 24px;
+			aspect-ratio: 588 / 326;
+
+			@include media-mx(991) {
+				border-radius: 16px;
+				max-width: 100%;
+			}
+
+			img {
+				width: 100%;
+				border-radius: 24px;
+
+				@include media-mx(991) {
+					border-radius: 16px;
+				}
+			}
+		}
+	}
+}

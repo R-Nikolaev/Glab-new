@@ -1,0 +1,319 @@
+@import "../config/functions";
+@import "../config/mixins";
+
+//* База */
+.accordion {
+	//** Установить свои значения */
+	$radius: 32;
+	$icon-size: 48;
+
+	//** .accordion__item
+	&__item {
+		//** Установить свои значения */
+		padding: 0 rem(40);
+
+		&:first-of-type {
+			border-start-start-radius: rem($radius);
+			border-start-end-radius: rem($radius);
+		}
+
+		&:last-of-type {
+			border-end-end-radius: rem($radius);
+			border-end-start-radius: rem($radius);
+		}
+
+		&:not(:first-of-type) {
+			border-block-start: 0;
+		}
+
+		&.open {
+			.accordion__header {
+				&::after {
+					transform: rotate(0deg) !important;
+				}
+			}
+
+			.accordion__content {
+				block-size: max-content;
+
+				//** Установить свои значения */
+				padding: rem(24) rem(0) rem(36);
+			}
+		}
+	}
+
+	//** .accordion__header
+	&__header {
+		display: flex;
+		position: relative;
+
+		/** Установить свои значения */
+		padding: rem(36) rem(0);
+		align-items: center;
+		justify-content: space-between;
+		transition: all 0.3s ease-in-out;
+		cursor: pointer;
+
+		&:hover {
+			background: rgba(#fff, 2%);
+		}
+
+		&:active {
+			background: rgba(#fff, 5%);
+		}
+
+		@include pseudo-cell(after, static) {
+			block-size: rem($icon-size);
+			inline-size: rem($icon-size);
+			flex-shrink: 0;
+			background-position: center;
+			background-repeat: no-repeat;
+			transform: rotate(180deg);
+			transition: transform 0.6s ease-in-out;
+			transition: all 0.3s ease-in-out;
+		}
+	}
+
+	//** .accordion__content
+	&__content {
+		block-size: 0;
+
+		/** Установить свои значения */
+		padding: 0 rem(0);
+		overflow: hidden;
+		transition: all 0.3s ease-in-out;
+	}
+}
+
+//* Программа твоего обучения */
+.programm-accordion {
+	//** Установить свои значения */
+	$radius: 32;
+	$icon-size: 48;
+	inline-size: 100%;
+
+	//** .accordion__item
+	.accordion__item {
+		padding: 0 rem(40);
+		color: var(--grayscale-01);
+		background-color: var(--white);
+
+		&:first-child {
+			border-radius: 2rem 2rem 0 0;
+
+			@include media-mx(991) {
+				border-radius: 1rem 1rem 0 0;
+			}
+		}
+
+		&:last-child {
+			border-radius: 0 0 2rem 2rem;
+
+			@include media-mx(991) {
+				border-radius: 0 0 1rem 1rem;
+			}
+		}
+
+		&.open {
+			.accordion__content {
+				padding: rem(24) rem(0) rem(36);
+			}
+		}
+
+		&.disclosed {
+			& .accordion__header {
+				column-gap: 1.5rem;
+				justify-content: flex-start;
+
+				.img-box {
+					block-size: 5.1875rem;
+					inline-size: 5.1875rem;
+					flex-shrink: 0;
+				}
+
+				h3 {
+					position: relative;
+					padding-inline-start: 2rem;
+
+					@include pseudo-cell(before, absolute) {
+						inset-block-start: 50%;
+						inset-inline-start: 0;
+						z-index: 1;
+						block-size: 1.5rem;
+						inline-size: 1.5rem;
+						flex-shrink: 0;
+						background-image: url("data:image/svg+xml,%3Csvg width='24' height='25' viewBox='0 0 24 25' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M12 2.55042L15.2328 9.10082L22.4616 10.1512L17.2308 15.25L18.4656 22.4496L12 19.0504L5.53431 22.4496L6.76914 15.25L1.53833 10.1512L8.76713 9.10082L12 2.55042Z' fill='url(%23paint0_linear_1_1196)' /%3E%3Cdefs%3E%3ClinearGradient id='paint0_linear_1_1196' x1='12' y1='2.55041' x2='9.49976' y2='23.5001' gradientUnits='userSpaceOnUse'%3E%3Cstop stop-color='%23FCE188' /%3E%3Cstop offset='0.315075' stop-color='%23FCE188' /%3E%3Cstop offset='1' stop-color='%23E74D07' /%3E%3C/linearGradient%3E%3C/defs%3E%3C/svg%3E");
+						background-size: rem(24);
+						background-position: center;
+						background-repeat: no-repeat;
+						transform: translateY(-50%);
+					}
+
+					@include media-mx(991) {
+						padding-inline-start: 0;
+
+						@include pseudo-cell(before, absolute) {
+							display: none;
+						}
+					}
+				}
+
+				@include pseudo-cell(after, static) {
+					inline-size: 0;
+					block-size: 0;
+				}
+
+				@include media-mx(991) {
+					flex-direction: column;
+
+					.img-box {
+						inline-size: 3.5rem;
+						block-size: 3.5rem;
+					}
+				}
+			}
+		}
+
+		//** .accordion__header
+		.accordion__header {
+			/** Установить свои значения */
+			padding: rem(36) rem(0);
+
+			&:hover {
+				@include pseudo-cell(after, static) {
+					background-color: var(--grayscale-01);
+					background-image: url("data:image/svg+xml,%3Csvg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11.9764 3.52596L11.9764 20.2593M18.6542 13.5927L12.3531 20.1088C12.1589 20.3097 11.8377 20.3124 11.6401 20.1148L5.34514 13.8198' stroke='white' stroke-width='1.91667' stroke-linecap='round' /%3E%3C/svg%3E");
+				}
+			}
+
+			h3 {
+				margin-block-end: 1rem;
+				font-weight: 700;
+				font-size: 1.75rem;
+
+				@include media-mn(1900) {
+					font-size: 2rem;
+				}
+
+				@include media-mx(991) {
+					margin-block-end: 0.25rem;
+					font-size: 1rem;
+				}
+			}
+
+			@include media-mx(991) {
+				padding: rem(16) rem(0);
+				align-items: flex-start;
+			}
+
+			@include pseudo-cell(after, static) {
+				border-radius: 50%;
+				block-size: rem($icon-size);
+				inline-size: rem($icon-size);
+				flex-shrink: 0;
+				background-image: url("data:image/svg+xml,%3Csvg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11.9764 3.52597L11.9764 20.2594M18.6542 13.5927L12.3531 20.1088C12.1589 20.3097 11.8377 20.3124 11.6401 20.1148L5.34514 13.8198' stroke='%231F222E' stroke-width='1.91667' stroke-linecap='round'/%3E%3C/svg%3E");
+				background-color: var(--grayscale-08);
+				background-size: calc(rem($icon-size) / 2);
+				background-position: center;
+				background-repeat: no-repeat;
+				transform: rotate(180deg);
+				transition: transform 0.6s ease-in-out;
+				transition: all 0.3s ease-in-out;
+
+				@include media-mx(991) {
+					inline-size: calc(rem($icon-size) / 2);
+					block-size: calc(rem($icon-size) / 2);
+					background-size: calc(rem($icon-size) / 4);
+				}
+			}
+		}
+
+		//** .accordion__content
+		.accordion__content {
+			h4 {
+				margin: 1rem 0 0.25rem;
+				line-height: 140%;
+				font-weight: 700;
+				color: var(--grayscale-01);
+
+				&:first-of-type {
+					margin-block-start: 0;
+				}
+
+				@include media-mn(1900) {
+					font-size: 1.125rem;
+				}
+
+				@include media-mx(991) {
+					margin-block-start: 0.875rem;
+					font-size: 0.875rem;
+				}
+			}
+
+			p {
+				@include media-mn(1900) {
+					font-size: 1.125rem;
+				}
+
+				@include media-mx(991) {
+					line-height: 140%;
+					font-weight: 500;
+					font-size: 0.875rem;
+				}
+			}
+			ol{
+				padding-left: 1rem;
+
+				li {
+					list-style-type: decimal;
+				}
+			}
+		}
+
+		@include media-mx(991) {
+			padding: 0 rem(16);
+		}
+	}
+}
+
+//* Футер */
+.footer-accordion {
+	//** Установить свои значения */
+	$icon-size: 24;
+	display: flex;
+	margin-block-start: 1.5rem;
+	inline-size: 100%;
+	row-gap: 1.5rem;
+	flex-direction: column;
+
+	//** .accordion__item
+	.accordion__item {
+		padding: 0;
+		color: var(--white);
+		background-color: initial;
+
+		&.open {
+			.accordion__content {
+				padding: rem(24) rem(0);
+			}
+		}
+
+		//** .accordion__header
+		.accordion__header {
+			margin-block-end: 0;
+			padding: 0;
+
+			@include pseudo-cell(after, static) {
+				block-size: rem($icon-size);
+				inline-size: rem($icon-size);
+				flex-shrink: 0;
+				background-image: url("data:image/svg+xml,%3Csvg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M12.53 9.21979L18.002 14.6929L16.9412 15.7534L11.9996 10.8108L7.05797 15.7534L5.99721 14.6929L11.4692 9.21979C11.6099 9.07911 11.8006 9.00007 11.9996 9.00007C12.1985 9.00007 12.3893 9.07911 12.53 9.21979Z' fill='white' /%3E%3C/svg%3E");
+				background-color: initial;
+				background-position: center;
+				background-repeat: no-repeat;
+				transform: rotate(180deg);
+				transition: transform 0.6s ease-in-out;
+			}
+		}
+	}
+}

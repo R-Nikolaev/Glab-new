@@ -1,0 +1,53 @@
+.about {
+	margin-top: 80px;
+
+	.section-title {
+		margin-bottom: 40px;
+
+		span{
+			background-color: var(--primary-06);
+			color: var(--white);
+
+			@include media-mx(991) {
+				color: var(--primary-06);
+				background-color: initial;
+			}
+		}
+	}
+
+	.item {
+		height: 100%;
+		padding: 65px 24px 24px;
+		background-size: cover!important;
+		border-radius: 24px;
+
+		b {
+			font-size: 32px;
+			font-weight: 700;
+			line-height: 125%;
+			color: #1f222e;
+			margin-bottom: 6px;
+
+			@include media-mx(991) {
+				font-size: 24px;
+			}
+		}
+
+		p {
+			line-height: 125%;
+			color: #9ea4be;
+		}
+	}
+
+	.row > div:nth-child(1) .item {
+		background: url('./../images/about-1.jpg') center center no-repeat;
+	}
+
+	.row > div:nth-child(2) .item {
+		background: url('./../images/about-2.jpg') center center no-repeat;
+	}
+
+	.row > div:nth-child(3) .item {
+		background: url('./../images/about-3.jpg') center center no-repeat;
+	}
+}

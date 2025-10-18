@@ -1,0 +1,153 @@
+.reviews {
+	margin: 100px 0;
+	@include media-mx(991) {
+		margin: 90px 0 100px;
+	}
+
+	.section-title {
+		margin-bottom: 12px;
+
+		span {
+			font-weight: 700;
+			line-height: 120%;
+			width: fit-content;
+			padding: 8px 115px;
+			text-align: center;
+			color: var(--white);
+			border-radius: 16px;
+			background: var(--primary-06);
+			@include media-mx(991) {
+				color: var(--primary-06);
+				background: initial;
+			}
+		}
+	}
+
+	.section-desc {
+		font-size: 20px;
+		font-weight: 500;
+		line-height: 140%;
+		max-width: 840px;
+		margin: 0 0 80px;
+		text-align: center;
+		letter-spacing: 1px;
+		color: var(--grayscale-05);
+		@include media-mx(991) {
+			font-size: 14px;
+			text-align: left;
+		}
+	}
+
+	.reviews-slider {
+		.swiper-wrapper {
+			.swiper-slide-shadow-left,
+			.swiper-slide-shadow-right {
+				border-radius: 32px;
+			}
+		}
+
+		.item {
+			padding: 24px;
+			color: var(--white);
+			border-radius: 24px;
+			background: #9789d2;
+			height: 100%;
+
+			.course-name {
+				font-family: var(--second-family);
+				font-size: 14px;
+				line-height: 143%;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				width: fit-content;
+				margin-bottom: 24px;
+				padding: 4px 16px;
+				border: 1px solid #e3e5ec;
+				border-radius: 24px;
+				background: rgba(255, 255, 255, 0.3);
+			}
+
+			.course-teacher {
+				margin-bottom: 16px;
+
+				.img-box {
+					max-width: 112px;
+
+					img {
+						width: 100%;
+					}
+				}
+
+				b {
+					font-size: 24px;
+					font-weight: 700;
+					line-height: 117%;
+				}
+			}
+
+			.course-desc {
+				line-height: 125%;
+			}
+		}
+
+		.reviews-navigation {
+			position: relative;
+			width: 104px;
+			height: 48px;
+			margin-top: 40px;
+			border-radius: 40px;
+			background: var(--grayscale-07);
+
+			.reviews-next,
+			.reviews-prev {
+				top: 4px;
+				width: 40px;
+				height: 40px;
+				margin-top: 0;
+				transition: all 0.3s ease-in-out;
+				color: var(--grayscale-05);
+				border-radius: 50%;
+				background-color: var(--white);
+
+				&:hover {
+					color: var(--white);
+					background-color: var(--grayscale-01);
+				}
+			}
+
+			.reviews-next::after,
+			.reviews-prev::after {
+				font-size: 20px;
+			}
+
+			.reviews-next {
+				right: 4px;
+			}
+
+			.reviews-prev {
+				left: 4px;
+			}
+		}
+
+		.swiper-slide:nth-child(1) .item {
+			background-color: var(--grayscale-05);
+		}
+
+		.swiper-slide:nth-child(2) .item {
+			background-color: #5A896E;
+		}
+
+		.swiper-slide:nth-child(3) .item {
+			background-color: var(--primary-04);
+		}
+
+		.swiper-slide:nth-child(4) .item {
+			background-color: var(--primary-02);
+		}
+
+		.swiper-slide:nth-child(5) .item {
+			background-color: #858585;
+		}
+	}
+}

@@ -1,0 +1,243 @@
+.profession {
+	margin-top: 180px;
+	@include media-mx(992) {
+		margin-top: 70px;
+	}
+
+	.section-title {
+		margin-bottom: 80px;
+
+		span {
+			color: var(--white);
+			background: var(--primary-02);
+			@include media-mx(992) {
+				color: var(--primary-02);
+				background: initial;
+			}
+		}
+
+		@include media-mx(991) {
+			margin-bottom: 40px;
+		}
+	}
+
+	.prof-nav-slider {
+		width: fit-content;
+		margin-bottom: 60px;
+		border-radius: 32px;
+		background: var(--grayscale-07);
+
+		.swiper-wrapper {
+			justify-content: center;
+			max-width: 1204px;
+			@include media-mx(992) {
+				row-gap: 12px;
+			}
+		}
+
+		.swiper-slide {
+			@include media-mx(992) {
+				width: fit-content !important;
+				margin-right: auto !important;
+			}
+		}
+
+		.swiper-slide:not(.swiper-slide-thumb-active) span {
+			&:hover {
+				background: var(--grayscale-08);
+			}
+		}
+
+		.swiper-slide-thumb-active span {
+			color: var(--white);
+			background: var(--grayscale-01);
+		}
+
+		@include media-mx(992) {
+			width: 100%;
+			border-radius: 0;
+			background-color: initial;
+		}
+
+		span {
+			display: block;
+			padding: 16px 28px;
+			cursor: pointer;
+			transition: hover 0.3s ease-in-out;
+			text-align: center;
+			color: var(--grayscale-01);
+			border-radius: 32px;
+
+			img {
+				width: 20px;
+				height: 20px;
+			}
+
+			@include media-mx(992) {
+				padding: 6px 12px;
+				background-color: var(--grayscale-07);
+			}
+		}
+	}
+
+	.prof-slider {
+		margin-bottom: 60px;
+
+		.row {
+			row-gap: 1rem;
+			@include media-mx(992) {
+				overflow-x: auto;
+				flex-wrap: nowrap;
+				min-width: 100%;
+				&::-webkit-scrollbar {
+					display: none;
+				}
+			}
+		}
+
+		.courses_item {
+			display: flex;
+			flex-direction: column;
+			min-height: 400px;
+			padding: 24px;
+			border-radius: 24px;
+			background-color: #f2f3f6;
+			@include media-mx(767) {
+				min-height: 400px;
+			}
+			@include media-mx(600) {
+				min-height: 340px;
+			}
+			@include media-mx(500) {
+				min-height: 330px;
+				padding: 16px;
+			}
+
+			span {
+				font-size: 14px;
+				line-height: 143%;
+				width: fit-content;
+				padding: 4px 16px;
+				text-align: center;
+				color: var(--white);
+				border-radius: 24px;
+
+				&.orange {
+					background: #ff9600;
+				}
+
+				&.blue {
+					background: #72a0e3;
+				}
+
+				&.lime {
+					background: #00ff58;
+				}
+
+				&.pink {
+					background: #ff298d;
+				}
+
+				&.green {
+					background: #009f44;
+				}
+			}
+
+			h2 {
+				font-size: 24px;
+				font-weight: 700;
+				line-height: 117%;
+				margin: 12px 0 16px;
+				color: var(--grayscale-01);
+
+				@include media-mx(575) {
+					font-size: 20px;
+				}
+			}
+
+			b {
+				font-family: var(--second-family);
+				font-size: 14px;
+				font-weight: 400;
+				line-height: 143%;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				width: fit-content;
+				padding: 4px 12px;
+				text-align: center;
+				color: #9ea4be;
+				border-radius: 24px;
+				background-color: var(--white);
+			}
+
+			p {
+				line-height: 125%;
+				color: var(--grayscale-03);
+				margin-top: auto;
+
+				@include media-mx(575) {
+					font-size: 14px;
+					line-height: 143%;
+				}
+			}
+
+			.image_box {
+				display: none;
+				margin-top: auto;
+				border-radius: 24px;
+
+				img {
+					border-radius: 24px;
+				}
+			}
+
+			button,
+			a.btn {
+				width: 100%;
+				margin-top: 24px;
+				padding: 12px 24px;
+				transition: background 0.3s ease-in-out;
+				color: var(--white);
+				border-radius: 24px;
+				background: var(--grayscale-01);
+
+				//@include media-mx(575) {
+				//  margin-top: 16px;
+				//}
+
+				&:hover {
+					background: var(--primary-10);
+				}
+			}
+		}
+	}
+
+	.btn {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		width: fit-content;
+		margin: 0 auto;
+		padding: 16px 24px;
+		color: #9ea4be;
+		border: 1px solid #e3e5ec;
+		border-radius: 32px;
+		background-color: var(--white);
+		column-gap: 10px;
+		transition: all .3s ease-in-out;
+
+		svg {
+			color: #9EA4BE;
+		}
+
+		&:hover {
+			color: var(--white);
+			background: var(--primary-10);
+
+			svg {
+				color: var(--white);
+			}
+		}
+	}
+}
